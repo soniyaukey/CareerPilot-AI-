@@ -32,3 +32,9 @@ backend/.venv/Scripts/python -m uvicorn backend.main:app --reload
 
 Open `http://127.0.0.1:8000/docs`.
 #
+
+CareerPilot AI is built and running:
+
+App (Frontend): https://3000-i4w61fnohwe708r4knv57-79af01fd2d014b1d.preview.raccoonai.tech
+
+Backend API & Docs: https://8000-i4w61fnohwe708r4knv57-79af01fd2d014b1d.preview.raccoonai.tech/docs (health check at /health)
